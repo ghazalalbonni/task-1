@@ -1,0 +1,13 @@
+#div1 {
+    display :flex;
+    flex-direction: row;
+    background-color: bisque;
+    gap: 3px;
+}
+
+#res {
+    display: flex;
+        flex-direction: row;
+    gap: 3px;
+background-color: aquamarine;
+}
